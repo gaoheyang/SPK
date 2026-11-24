@@ -2,9 +2,9 @@
   "updates": {
     "windows": {
       "open-url": "",
-      "latest-version": "v5.7.0",
-      "download-url": "https://raw.githubusercontent.com/gaoheyang/SPK/refs/heads/main/SPK_v5.7.7z",
-      "changelog": "<h3>Version 5.7.0</h3><ul><li>修复显示中文乱码问题</li><li>新增FireWater和JustFloat协议解析Lua脚本</li></ul>",
+      "latest-version": "v5.8.0",
+      "download-url": "https://raw.githubusercontent.com/gaoheyang/SPK/refs/heads/main/SPK_v5.8.7z",
+      "changelog": "<h3>Version 5.8.0</h3><ul><li>多帧管理器添加导入导出功能</li><li>优化软件启动速度</li><li>添加更多的字符编码支持</li><li>发送ASCII时去掉输入框末尾的回车换行</li><li>优化部分UI样式</li></ul>",
       "mandatory-update": false
     }
   }

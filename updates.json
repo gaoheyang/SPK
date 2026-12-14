@@ -2,9 +2,9 @@
   "updates": {
     "windows": {
       "open-url": "",
-      "latest-version": "v5.8.0",
-      "download-url": "https://raw.githubusercontent.com/gaoheyang/SPK/refs/heads/main/SPK_v5.8.7z",
-      "changelog": "<h3>Version 5.8.0</h3><ul><li>多帧管理器添加导入导出功能</li><li>优化软件启动速度</li><li>添加更多的字符编码支持</li><li>发送ASCII时去掉输入框末尾的回车换行</li><li>优化部分UI样式</li></ul>",
+      "latest-version": "v5.9.0",
+      "download-url": "https://raw.githubusercontent.com/gaoheyang/SPK/refs/heads/main/SPK_v5.9.7z",
+      "changelog": "<h3>Version 5.9.0</h3><ul><li>添加新lua API，可更改波形控件的通道名称</li><li>优化保存实时log到文件的用户体验</li><li>多帧管理器添加重命名功能</li><li>添加Release Note 菜单项</li><li>添加发送新行常驻功能</li></ul>",
       "mandatory-update": false
     }
   }
